@@ -37,14 +37,14 @@ public class InfoActivity extends AppCompatActivity {
 
     private void setInfoData() {
 
-        jadwalSeninTextView.setText("Senin:\n08:00 - Pemrograman Mobile\n10:00 - Basis Data");
-        jadwalSelasaTextView.setText("Selasa:\n08:00 - Algoritma Pemrograman\n10:00 - Jaringan Komputer");
+        jadwalSeninTextView.setText("Senin:\n08:00 - Matematika Diskrit\n11:00 - Literasi Digital");
+        jadwalSelasaTextView.setText("Selasa:\n08:00 - Basis Data\n11:00 - Intermediate English");
 
         infoDetailTextView.setText(
-                "Mata Kuliah: Pemrograman Mobile\n" +
+                "Mata Kuliah: Matematika Diskrit\n" +
                         "Dosen: Prawidya Destarianto\n" +
-                        "📌 Membahas pembuatan aplikasi Android dengan Java/Kotlin.\n" +
-                        "👉 Capaian: Mahasiswa mampu membangun aplikasi mobile sederhana."
+                        "📌 Melatih kemampuan penalaran matematis, analisis kombinatorial, berpikir algoritmik, dan bekerja dengan struktur diskrit untuk menyelesaikan masalah di berbagai bidang, terutama ilmu komputer.\n" +
+                        "👉 Capaian: mahasiswa mampu memahami konsep-konsep dasar seperti logika, himpunan, relasi, fungsi, teori graf, dan kombinatorika, kemampuan menganalisis masalah secara logis dan sistematis."
         );
     }
 }

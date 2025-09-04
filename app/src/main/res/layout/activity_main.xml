@@ -72,7 +72,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Nama : MOHAMMAD YASSIR THORIQ"
+                android:text="Nama : Alif Micca Muhammad"
                 android:textSize="20sp"
                 android:textStyle="bold"
                 android:textColor="#FFFFFF"
@@ -81,7 +81,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="NIM : E41240985"
+                android:text="NIM : E41241046"
                 android:textSize="20sp"
                 android:textStyle="bold"
                 android:textColor="#FFFFFF"
@@ -133,8 +133,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="08:00 - 09:40 - Pemrograman Mobile (Lab 2)\n09:40 - 11:00 - Basis Data (Lab 2)"
-                    android:textSize="16sp"
+                    android:text="08:00 - 10:00 - Matematika Diskrit (Lab 3.1)\n11:00 - 13:00 - Literasi Digital (Lab 3.10)" android:textSize="16sp"
                     android:textColor="#E0E0E0"
                     android:layout_marginBottom="20dp"
                     android:layout_gravity="center_horizontal" />
@@ -152,7 +151,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="08:00 - 09:40 - Algoritma Pemrograman (Lab 1)\n09:40 - 11:00 - Jaringan Komputer (Lab 3)"
+                    android:text="08:00 - 10:00 - Basis Data (Lab 4.3)\n11:00 - 13:00 - Intermediate English (Lab 3)"
                     android:textSize="16sp"
                     android:textColor="#E0E0E0"
                     android:layout_marginBottom="20dp"
@@ -177,7 +176,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Pemrograman Mobile"
+                    android:text="Matematika Diskrit"
                     android:textSize="26sp"
                     android:textStyle="bold"
                     android:textColor="#FFEB3B"
@@ -187,7 +186,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Mata Kuliah: Pemrograman Mobile\nJadwal: Senin, 08:00 – 09:40 (Lab 2)\n\n📌 Belajar membuat aplikasi Android dengan Java/Kotlin di Android Studio, meliputi UI, database lokal, dan integrasi layanan.\n\n👉 Capaian: Mahasiswa mampu merancang dan membangun aplikasi mobile sederhana."
+                    android:text="Mata Kuliah: Matematika Diskrit\nJadwal: Senin, 08:00 – 10:00 (Lab 3.1)\n\n📌 Tujuan: Melatih kemampuan penalaran matematis, analisis kombinatorial, berpikir algoritmik, dan bekerja dengan struktur diskrit untuk menyelesaikan masalah di berbagai bidang, terutama ilmu komputer.\n\n👉 Capaian: mahasiswa mampu memahami konsep-konsep dasar seperti logika, himpunan, relasi, fungsi, teori graf, dan kombinatorika, kemampuan menganalisis masalah secara logis dan sistematis."
                     android:textSize="16sp"
                     android:textColor="#E0E0E0"
                     android:layout_gravity="center_horizontal" />

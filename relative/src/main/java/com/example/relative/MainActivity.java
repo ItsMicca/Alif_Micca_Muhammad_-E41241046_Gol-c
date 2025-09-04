@@ -39,8 +39,8 @@ public class MainActivity extends AppCompatActivity {
 
     private void setUserData() {
         // Data diri
-        namaTextView.setText("Nama : Mohammad Yassir Thoriq");
-        nimTextView.setText("NIM : E41240985");
+        namaTextView.setText("Nama : Alif Micca Muhammad");
+        nimTextView.setText("NIM : E41241046");
         prodiTextView.setText("Prodi : Teknik Informatika");
         jurusanTextView.setText("Jurusan : Teknologi Informasi");
     }
